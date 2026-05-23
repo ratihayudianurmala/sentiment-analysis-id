@@ -9,16 +9,17 @@ End-to-end NLP project untuk klasifikasi sentimen review film menggunakan Machin
 - Docker (containerization)
 
 ## Project Structure
-sentiment-analysis-id/
-├── data/           # dataset (tidak di-push ke GitHub)
-├── models/         # trained models
-├── src/
-│   ├── load_data.py    # ambil dataset via HuggingFace API
-│   ├── train.py        # training + MLflow tracking
-│   ├── save_model.py   # simpan model terbaik
-│   └── api.py          # FastAPI serving
-├── Dockerfile
-└── requirements-docker.txt
+
+    sentiment-analysis-id/
+    ├── data/           # dataset (tidak di-push ke GitHub)
+    ├── models/         # trained models
+    ├── src/
+    │   ├── load_data.py    # ambil dataset via HuggingFace API
+    │   ├── train.py        # training + MLflow tracking
+    │   ├── save_model.py   # simpan model terbaik
+    │   └── api.py          # FastAPI serving
+    ├── Dockerfile
+    └── requirements-docker.txt
 
 ## How to Run
 
