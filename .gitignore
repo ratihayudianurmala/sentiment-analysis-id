@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Data & Models
+data/
+models/
+
+# Virtual environment
+venv/
+.venv/
+
+# MLflow
+mlruns/
