@@ -1,6 +1,6 @@
 # Sentiment Analysis API
 
-End-to-end NLP project untuk klasifikasi sentimen review film menggunakan Machine Learning.
+End-to-end NLP project untuk klasifikasi sentimen komentar positif atau negatif menggunakan Machine Learning.
 
 ## Tech Stack
 - Python, Scikit-learn, TF-IDF
